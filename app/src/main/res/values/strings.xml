@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Kotlin_Examen_1ºTri</string>
+
+
+
+
+        <string name="anadir_planta">Añadir planta</string>
+        <string name="ultimo_riego">Último riego: %1$s · %2$s</string>
+        <string name="estado_saludable">Saludable</string>
+        <string name="estado_necesita_atencion">Necesita atención</string>
+
+
+        <string name="titulo_nueva_planta">Nueva planta</string>
+        <string name="hint_nombre">Nombre</string>
+        <string name="hint_ubicacion">Ubicación (salón, balcón…)</string>
+        <string name="hint_notas">Notas (opcional)</string>
+        <string name="imagen_de_la_planta">Imagen de la planta</string>
+        <string name="ayuda_imagen">Elige una ilustración. Si no seleccionas ninguna, se usará la imagen genérica.</string>
+        <string name="hint_seleccionar_imagen">Seleccionar imagen</string>
+        <string name="imagen_generica">Imagen genérica</string>
+        <string name="opcion_monstera">Monstera</string>
+        <string name="opcion_sansevieria">Sansevieria</string>
+        <string name="opcion_pothos">Pothos</string>
+        <string name="opcion_ficus">Ficus</string>
+        <string name="opcion_cactus">Cactus</string>
+        <string name="ultimo_riego_titulo">Último riego</string>
+        <string name="seleccionar_fecha">Seleccionar fecha</string>
+        <string name="seleccionar_hora">Seleccionar hora</string>
+        <string name="fecha_seleccionada">Fecha: %1$s</string>
+        <string name="hora_seleccionada">Hora: %1$s</string>
+        <string name="guardar_planta">Guardar planta</string>
+        <string name="error_obligatorio">Este campo es obligatorio</string>
+        <string name="error_fecha_hora">Selecciona la fecha y la hora del último riego</string>
+
+
+        <string name="titulo_detalle">Detalle de la planta</string>
+        <string name="notas">Notas</string>
+        <string name="sin_notas">Sin notas</string>
+        <string name="estado_de_salud">Estado de salud</string>
+        <string name="marcar_necesita_atencion">Marcar como necesita atención</string>
+        <string name="marcar_saludable">Marcar como saludable</string>
+        <string name="ayuda_guardar_cambios">Pulsa «Guardar cambios» para aplicar el estado.</string>
+        <string name="guardar_cambios">Guardar cambios</string>
+        <string name="volver">Volver</string>
+</resources>
